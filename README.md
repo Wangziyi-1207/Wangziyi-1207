@@ -1,5 +1,8 @@
 ## Hi there 👋
-
+## 안녕하세요. 
+## 저는 왕자의입니다. 학번은 22313781입니다. 
+## 저는 중국에서 왔으며, 지난 학년도에 편입한 학생으로 현재 기계IT대학 컴퓨터학과 3학년에 재학 중입니다. 
+## 이곳에서 공부하며 다양한 문화와 생활을 경험하게 되어 매우 기쁩니다.
 <!--
 **Wangziyi-1207/Wangziyi-1207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
